@@ -6,6 +6,10 @@ Format based loosely on [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Added
+
+- **Undeath comes ready to summon.** A spell named Undeath now arrives with the system's Zombie and Skeleton in its Summonings, set to ask which one, so casting it raises one undead with no setup. Undeath spells already in a world get the same the next time the GM loads it. A spell whose summoning you have already set, even emptied, is left alone.
+
 ## [7.0.0] — 2026-11-20 — Updates reach worlds on 6.90 again
 
 ### Changed

@@ -186,6 +186,7 @@ import { registerContainerHooks, patchGetPhysicalItemsForContainers, injectBasic
 import { isUnidentified } from "./shared/sd4Compat.mjs";
 import { initUnidentifiedSheetContext } from "./inventory/UnidentifiedDisplaySD.mjs";
 import { registerItemCreateFlagPreservation, registerSpellItemFlagPreservation } from "./items/item-flag-preservation.mjs";
+import { registerUndeathDefaultSummon } from "./items/undeath-default-summon.mjs";
 import { patchPlayerSheetForTransfers } from "./inventory/player-transfers.mjs";
 import { enhanceDetailsTab, enhanceAbilitiesTab, enhanceTalentsTab, enhanceEffectsTab } from "./character-sheet/enhanced-tabs.mjs";
 import { patchCharacterGeneratorRolls } from "./character-sheet/character-generator.mjs";
@@ -886,6 +887,7 @@ if (anyFeatureEnabled(
 )) {
 	registerItemCreateFlagPreservation();
 }
+if (featureEnabled(FEATURE_IDS.SPELL_ACTIVITY)) registerUndeathDefaultSummon();
 
 
 // Before party actor is created, ensure proper prototype token settings
